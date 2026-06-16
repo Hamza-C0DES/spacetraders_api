@@ -3,9 +3,10 @@
 
 require('dotenv').config();
 
-// Access them using process.env.YOUR_VARIABLE_NAME
-console.log(process.env.API_KEY);
-console.log(process.env.PORT);
+// access variables inside .env file by using process.env.VARIABLE_NAME //
+const API_KEY = process.env.API_KEY;
+// console.log(process.env.API_KEY);
+// console.log(process.env.PORT);
 
 // we are creating an object called option //
 // object is specified via curly braces {} //
