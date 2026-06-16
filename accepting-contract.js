@@ -15,12 +15,12 @@ const option = {
     method: "POST",
     // line 6 we have a method property which points to "POST" //    
     headers: {
-        // line 8 we create another object called headers, inside of the option object //
+        // line 17 we create another object called headers, inside of the option object //
         // thus we have created a nested object, an object inside of an object //
         // 'Content-Type': 'application/json', //
-        // line 11 here we have a content-type property which points to applications/json path //
+        // line 20 here we have a content-type property which points to applications/json path //
         'Authorization': `Bearer ${API_KEY}`,
-        // line 13 we have a property called authorization which points to my account key //
+        // line 22 we have a property called authorization which points to my account key //
     },
 };
 
