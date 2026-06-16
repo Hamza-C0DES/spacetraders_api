@@ -1,6 +1,12 @@
 
 // Accepting the contract //
 
+require('dotenv').config();
+
+// Access them using process.env.YOUR_VARIABLE_NAME
+console.log(process.env.API_KEY);
+console.log(process.env.PORT);
+
 // we are creating an object called option //
 // object is specified via curly braces {} //
 const option = {
@@ -12,7 +18,7 @@ const option = {
         // thus we have created a nested object, an object inside of an object //
         // 'Content-Type': 'application/json', //
         // line 11 here we have a content-type property which points to applications/json path //
-        'Authorization': 'Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZGVudGlmaWVyIjoiU1A0Q0VfVFI0REVSIiwidmVyc2lvbiI6InYyLjMuMCIsInJlc2V0X2RhdGUiOiIyMDI2LTA2LTE0IiwiaWF0IjoxNzgxNjE5MTMyLCJzdWIiOiJhZ2VudC10b2tlbiJ9.xSRmnxhQ3uzjmesDbQqrwsjECcqMRmXC2sIXqe4qZphvmhac5HrMYC_8WHlqYOjfeOdGGoc45lnYig4y-WjZ8kZpFotQZvLQNp8tL0s00LkFJ4w_qw_X0raa8Q1oyRJaQ1axxBtoxqV3pShnUyQ4W9dMiZnOOiaboYC8lRywpR1RCby4v78X-jTJ7qaJJ9zTkyzOd3A6bhmZxuKYozpPgT1AI2qOyVAnYRsBQo7pKlyqLYrUnlSMQ6OkiozpfZii6xF33dnMejdvLU6IgBGpVaMjJFocKT8uTI-9yDVswQsnvAhTyYblYt1yp8EMH8l_wxVPQMYjj5yPTmur_bOA_4ceLDyDiOIENJ2uGRmkVweQ2AX4HV2P1hoL2sbmAbm6sv29QzEDvh-pwsxSjCkuTG0VO06_d05gT9F-5VlQbqZms8ckCHNEjAJ-x-gKf_7JYUy7f4X6tVVbZ7YZtHsT0UqGVz4FkuGiiGCV6m6ZB4sg0qAG_dyJ8G1JfwjnLKajsIxTx4eGluURSPNGZ4c73WNBmtA6lV45pRMixHTxZIIaSfuSv02QVM53geNjs80oOc36yJ20VMuciZ8mef6GPwc-_9D_wlAJekk2DbKap-z08EgnlrfPPYMae4C8oticE_BPOSavdlo_8XWGA5CssKdO2UNG8WN6bpJhFrp1fI0',
+        'Authorization': `Bearer ${API_KEY}`,
         // line 13 we have a property called authorization which points to my account key //
     },
 };
